@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "VerbalReasoning",
+    "slug": "VerbalReasoning",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dionysisc.verbalreasoning"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.dionysisc.verbalreasoning"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
